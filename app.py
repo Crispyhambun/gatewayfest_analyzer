@@ -1,6 +1,9 @@
 import re
 
 import matplotlib
+
+matplotlib.use("Agg")
+
 import matplotlib.pyplot as plt
 import nltk
 import pandas as pd
@@ -10,7 +13,6 @@ import streamlit as st
 from textblob import TextBlob
 from wordcloud import WordCloud
 
-matplotlib.use("Agg")
 nltk.download("stopwords", quiet=True)
 from nltk.corpus import stopwords
 
